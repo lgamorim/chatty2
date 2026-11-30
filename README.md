@@ -7,6 +7,10 @@
 
 _A console app for messaging another computer on the same local network (alpha)._
 
+> [!WARNING]
+> **This project is abandoned.** This repository was an experiment and is no longer under
+> development. It is incomplete, unmaintained, and left public solely for reference purposes.
+
 Chatty2 is a peer-to-peer LAN chat tool. Anything you type without a leading `/` is sent as a
 message to whichever peer you're currently connected to. Anything starting with `/` is a command.
 
