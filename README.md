@@ -1,5 +1,6 @@
 # Chatty2
 
+![Unmaintained](https://img.shields.io/badge/Status-Abandoned-red)
 [![CI](https://github.com/lgamorim/chatty2/actions/workflows/ci.yml/badge.svg)](https://github.com/lgamorim/chatty2/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
