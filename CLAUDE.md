@@ -63,12 +63,12 @@ implement/review flow over every PR — see that overlay for the contract betwee
 ```
 
 That combination matches no single profile in `profiles/`, so `sync.ps1` copies the modules
-without a profile manifest and prints the `@import` lines above to paste here. Re-audit for
-drift by re-running the **same flags** with `-Check` — it cannot infer how the set was
-composed, so omitting them compares against the wrong set:
+without a profile manifest and prints the `@import` lines above to paste here. It also stamps
+the source commit and that composition into `.claude/rules/.sync-source`, so a re-audit for
+drift needs no flags:
 
 ```powershell
-./tools/sync.ps1 -Target <path-to>\chatty2 -Profile application-solo -Workflow team -Add workflow-agent-review-team -Check
+./tools/sync.ps1 -Target <path-to>\chatty2 -Check
 ```
 
 `-Check` compares normalized text rather than raw bytes, so a CRLF/LF difference between the
